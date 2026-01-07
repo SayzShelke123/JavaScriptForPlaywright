@@ -1,0 +1,21 @@
+Array methods---
+
+push- to add last element
+unshift- to add the first element
+pop-to remove last element
+shift-to remove first element
+indexOf()- to search the specific element (if the value is not present it will return -1)
+lastIndexOf()- it search from end
+slice(1,3)- 1 position element and 2nd position element, 3rd will not include
+ if we skip last index, it will print till end
+slice(-2)- last 2 elements
+slice()-  it copy the existing array
+splice- to remove element in between array
+
+
+includes-
+
+
+
+
+
